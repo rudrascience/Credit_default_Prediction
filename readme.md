@@ -30,12 +30,12 @@ The project follows an end-to-end credit risk modeling workflow, covering data q
 
 ## 🛠️ Technologies Used
 
-- **Python**
-- **Pandas**
-- **NumPy**
+- **Python** [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
+- **Pandas** [![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff)](#)
+- **NumPy** [![NumPy](https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff)](#)
 - **Matplotlib**
 - **Seaborn**
-- **Scikit-learn**
+- **Scikit-learn** [![Scikit-learn](https://img.shields.io/badge/-scikit--learn-%23F7931E?logo=scikit-learn&logoColor=white)](#)
 - **LightGBM**
 - **SciPy**
 - **Statsmodels**
@@ -87,7 +87,7 @@ The project follows a structured analytical workflow:
 
 ## 📊 Dataset
 
-The project uses a consumer credit risk dataset from kaggle : ![Kaggle](/kaggle/input/datasets/laotse/credit-risk-dataset)
+The project uses a consumer credit risk dataset from kaggle : [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=fff)](/kaggle/input/datasets/laotse/credit-risk-dataset)
 
 ### Key Features
 
