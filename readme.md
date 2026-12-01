@@ -40,7 +40,7 @@ The project follows an end-to-end credit risk modeling workflow, covering data q
 - **SciPy** ![SciPy](	https://img.shields.io/badge/SciPy-654FF0?style=for-the-badge&logo=SciPy&logoColor=white)
 - **Statsmodels** ![statsmodels](https://img.shields.io/badge/statsmodels-blue?logo=statsmodels)
 - **SHAP** <img src="https://img.shields.io/badge/SHAP-E91E63?style=flat-square&logoColor=white" />
-- **Jupyter Notebook** <img src="https://img.shields.io/badge/Jupyter-E91E63?style=flat-square&logoColor=yellow" />
+- **Jupyter Notebook** ![Jupyter Notebook](https://img.shields.io/badge/jupyter-FE7A16.svg?logo=jupyter&logoColor=white)
 
 ---
 
