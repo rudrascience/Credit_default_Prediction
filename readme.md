@@ -36,11 +36,11 @@ The project follows an end-to-end credit risk modeling workflow, covering data q
 - **Matplotlib** [![Matplotlib](https://custom-icon-badges.demolab.com/badge/Matplotlib-71D291?logo=matplotlib&logoColor=fff)](#)
 - **Seaborn** [![Seaborn](https://img.shields.io/badge/Seaborn-4EAEAA?logo=python&logoColor=fff)](#)
 - **Scikit-learn** [![Scikit-learn](https://img.shields.io/badge/-scikit--learn-%23F7931E?logo=scikit-learn&logoColor=white)](#)
-- **LightGBM** [![LightGBM](https://shields.io)](https://github.com/lightgbm-org/LightGBM)
+- **LightGBM** <img src="https://img.shields.io/badge/LightGBM-02B2AC?style=flat-square" />
 - **SciPy** ![SciPy](	https://img.shields.io/badge/SciPy-654FF0?style=for-the-badge&logo=SciPy&logoColor=white)
 - **Statsmodels** ![statsmodels](https://img.shields.io/badge/statsmodels-blue?logo=statsmodels)
-- **SHAP** ![SHAP](https://img.shields.io/badge/SHAP-pink?logo=SHAP)
-- **Jupyter Notebook**
+- **SHAP** <img src="https://img.shields.io/badge/SHAP-E91E63?style=flat-square&logoColor=white" />
+- **Jupyter Notebook** <img src="https://img.shields.io/badge/Jupyter-E91E63?style=flat-square&logoColor=yellow" />
 
 ---
 
