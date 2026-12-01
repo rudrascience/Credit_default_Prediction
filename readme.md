@@ -38,7 +38,7 @@ The project follows an end-to-end credit risk modeling workflow, covering data q
 - **Scikit-learn** [![Scikit-learn](https://img.shields.io/badge/-scikit--learn-%23F7931E?logo=scikit-learn&logoColor=white)](#)
 - **LightGBM** [![LightGBM](https://shields.io)](https://github.com/lightgbm-org/LightGBM)
 - **SciPy** ![SciPy](	https://img.shields.io/badge/SciPy-654FF0?style=for-the-badge&logo=SciPy&logoColor=white)
-- **Statsmodels** [![statsmodels](https://img.shields.io/badge/statsmodel-3776AB?logo=statsmodels&logoColor=fff)]
+- **Statsmodels** [![statsmodels](https://img.shields.io/badge/statsmodels-blue?logo=statsmodels)]
 - **SHAP**
 - **Jupyter Notebook**
 
