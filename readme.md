@@ -33,10 +33,10 @@ The project follows an end-to-end credit risk modeling workflow, covering data q
 - **Python** [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
 - **Pandas** [![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff)](#)
 - **NumPy** [![NumPy](https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff)](#)
-- **Matplotlib**
-- **Seaborn**
+- **Matplotlib** [![Matplotlib](https://custom-icon-badges.demolab.com/badge/Matplotlib-71D291?logo=matplotlib&logoColor=fff)](#)
+- **Seaborn** [![Seaborn](https://img.shields.io/badge/Seaborn-4EAEAA?logo=python&logoColor=fff)](#)
 - **Scikit-learn** [![Scikit-learn](https://img.shields.io/badge/-scikit--learn-%23F7931E?logo=scikit-learn&logoColor=white)](#)
-- **LightGBM**
+- **LightGBM** [![LightGBM](https://shields.io)](https://github.com/lightgbm-org/LightGBM)
 - **SciPy**
 - **Statsmodels**
 - **SHAP**
