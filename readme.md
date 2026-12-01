@@ -223,21 +223,11 @@ Examples include:
 
 ### Loan-to-Income Ratio
 
-\[
-\text{Loan-to-Income}
-=
-\frac{\text{Loan Amount}}{\text{Annual Income}}
-\]
 
 This measures loan size relative to the borrower's income.
 
 ### Credit History-to-Age Ratio
 
-\[
-\text{Credit History-to-Age}
-=
-\frac{\text{Credit History Length}}{\text{Age}}
-\]
 
 This provides a relative measure of credit experience.
 
@@ -329,14 +319,6 @@ The project evaluates multiple thresholds using an illustrative financial cost f
 
 The estimated cost of a false negative is based on:
 
-\[
-\text{FN Cost}
-=
-\text{Loan Exposure}
-\times
-\text{LGD}
-\]
-
 The false-positive cost represents the estimated opportunity cost of rejecting a good borrower.
 
 The selected threshold minimizes total estimated cost on the validation set.
@@ -375,9 +357,9 @@ Calibration is considered useful only if it improves probability reliability wit
 
 The project introduces Expected Loss estimation using the fundamental credit risk relationship:
 
-\[
-\boxed{EL = PD \times LGD \times EAD}
-\]
+
+EL = PD * LGD * EAD
+
 
 Where:
 
@@ -430,27 +412,6 @@ The project explores the relationship between borrower risk and loan pricing.
 
 A simplified required-rate framework is used:
 
-\[
-\text{Required Rate}
-=
-\text{Funding Cost}
-+
-\text{Operating Cost}
-+
-\text{Capital Cost}
-+
-\text{Target Margin}
-+
-\text{Expected Loss Rate}
-\]
-
-Where:
-
-\[
-\text{Expected Loss Rate}
-\approx
-PD \times LGD
-\]
 
 This illustrates how credit risk can influence pricing decisions.
 
