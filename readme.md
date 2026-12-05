@@ -30,7 +30,7 @@ The project follows an end-to-end credit risk modeling workflow, covering data q
 
 ## 🛠️ Technologies Used
 
-- **Python** [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
+- **Python** [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](https://www.python.org/)
 - **Pandas** [![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff)](#)
 - **NumPy** [![NumPy](https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff)](#)
 - **Matplotlib** [![Matplotlib](https://custom-icon-badges.demolab.com/badge/Matplotlib-71D291?logo=matplotlib&logoColor=fff)](#)
